@@ -1,0 +1,74 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Spaghetti Bolognese",
+      "image": "/images/pasta-bolognese-6.jpg",
+      "ingredients": ["Spaghetti", "Tomato", "Beef", "Onion", "Garlic"],
+      "instructions": "Boil pasta. Cook beef. Mix sauce. Combine and serve."
+    },
+    {
+      "id": 2,
+      "name": "Chicken Curry",
+      "image": "/images/Chicken-Curry-2.jpg",
+      "ingredients": ["Chicken", "Curry Powder", "Coconut Milk", "Onion", "Garlic"],
+      "instructions": "Cook chicken. Add spices. Simmer in coconut milk. Serve with rice."
+    },
+    {
+      "id": 3,
+      "name": "Vegetable Stir Fry",
+      "image": "/images/vegetable_stir_fry3.jpg",
+      "ingredients": ["Broccoli", "Carrot", "Bell Pepper", "Soy Sauce", "Garlic"],
+      "instructions": "Chop vegetables. Stir-fry in oil. Add soy sauce. Serve hot."
+    },
+    {
+      "id": 4,
+      "name": "Pancakes",
+      "image": "/images/Pancake-Recipe-1-1200.jpg",
+      "ingredients": ["Flour", "Milk", "Eggs", "Sugar", "Butter"],
+      "instructions": "Mix ingredients. Pour batter on pan. Cook until golden. Serve with syrup."
+    },
+    {
+      "id": 5,
+      "name": "Caesar Salad",
+      "image": "/images/Caesar-Salad-Recipe-5.jpg",
+      "ingredients": ["Lettuce", "Croutons", "Parmesan", "Caesar Dressing", "Chicken (optional)"],
+      "instructions": "Toss lettuce with dressing. Add croutons and Parmesan. Top with chicken if desired."
+    },
+    {
+      "id": 6,
+      "name": "Beef Tacos",
+      "image": "/images/crockpot-taco-meat-beef-tacos-6-of-8-1.jpg",
+      "ingredients": ["Taco Shells", "Beef", "Cheese", "Lettuce", "Salsa"],
+      "instructions": "Cook beef with spices. Fill taco shells with beef, cheese, and lettuce. Top with salsa."
+    },
+    {
+      "id": 7,
+      "name": "Margherita Pizza",
+      "image": "/images/how-to-make-authentic-margherita-pizza-at-home-recipe-4.jpg",
+      "ingredients": ["Pizza Dough", "Tomato Sauce", "Mozzarella", "Basil"],
+      "instructions": "Spread sauce on dough. Add cheese and basil. Bake until crust is golden."
+    },
+    {
+      "id": 8,
+      "name": "Grilled Salmon",
+      "image": "/images/grilled-salmon-9.jpg",
+      "ingredients": ["Salmon Fillet", "Olive Oil", "Lemon", "Garlic", "Herbs"],
+      "instructions": "Marinate salmon. Grill until cooked. Serve with lemon wedges."
+    },
+    {
+      "id": 9,
+      "name": "Chocolate Brownies",
+      "image": "/images/fudgy_brownie_recipe_featured.webp",
+      "ingredients": ["Chocolate", "Flour", "Butter", "Sugar", "Eggs"],
+      "instructions": "Mix ingredients. Pour into pan. Bake until set. Cool and cut into squares."
+    },
+    {
+      "id": 10,
+      "name": "Tomato Soup",
+      "image": "/images/Quick-Tomato-Soup-4.jpg",
+      "ingredients": ["Tomatoes", "Onion", "Garlic", "Vegetable Stock", "Cream"],
+      "instructions": "Cook tomatoes with onion and garlic. Add stock and simmer. Blend and add cream before serving."
+    }
+  ]
+}
