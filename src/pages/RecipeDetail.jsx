@@ -21,8 +21,8 @@ export default function RecipeDetail() {
     <div className="min-h-screen bg-gray-50 py-10 px-4">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8">
         {/* Image Card */}
-        <div className="md:w-1/2">
-          <div className="relative overflow-hidden rounded-2xl shadow-2xl transform transition duration-300 hover:scale-105 hover:shadow-3xl">
+        <div className="md:w-1/2 flex justify-center">
+          <div className="w-64 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
             <img
               src={recipe.image}
               alt={recipe.name}
@@ -35,7 +35,7 @@ export default function RecipeDetail() {
             </div>
           </div>
         </div>
-
+<br/><br/>
         {/* Recipe Details */}
         <div className="md:w-1/2 flex flex-col justify-start">
           <div>
